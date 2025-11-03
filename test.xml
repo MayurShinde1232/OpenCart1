@@ -1,0 +1,16 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Automation Suite">
+
+    <!-- Attach listener for Extent Reports -->
+
+
+    <!-- Define test -->
+    <test name="OpenCart Test Cases">
+        <classes>
+            <!-- Add your test classes here -->
+            <class name="PomTest.Login_Test"/>
+
+        </classes>
+    </test>
+
+</suite>
